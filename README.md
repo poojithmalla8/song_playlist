@@ -16,13 +16,13 @@ and per-song links. The page reads the same `data/songs-*.json` shards as the ba
 
 ## Counts
 
-- Unique songs: 380
-- With a direct Spotify track link: 374
-- With an Apple Music track link (iTunes match): 350
-- With a direct YouTube watch link: 207 (the rest use a labelled YouTube search link)
-- Languages: {'English': 335, 'Hindi': 17, 'Urdu': 8, 'Hindi/Urdu': 12, 'Spanish': 6, 'Punjabi': 1, 'Japanese': 1}
-- Types (from iTunes genre, see below): {'Pop': 116, 'Alternative / Indie': 63, 'Soundtrack': 11, 'Electronic / Dance': 35, 'Unknown': 30, 'Rock': 31, 'R&B / Soul': 15, 'Folk': 1, 'Hard Rock': 7, 'Indie Rock': 5, 'J-Pop': 5, 'Hip-Hop / Rap': 5, 'Singer/Songwriter': 6, 'Urbano latino': 3, 'Musicals': 1, 'K-Pop': 2, 'Metal': 2, 'Jazz': 3, 'Pop Latino': 4, 'Indie Pop': 7, 'Indian': 1, 'Country': 2, 'Roots Reggae': 1, 'Indian Pop': 6, 'Pop/Rock': 1, 'Latin': 3, 'Reggae': 1, 'Classical Crossover': 1, 'Bollywood': 4, 'Techno': 1, 'Contemporary R&B': 1, 'Adult Contemporary': 1, 'New Wave': 1, 'Christian': 1, 'Electronica': 2, "Children's Music": 1}
-- Posts with no verifiable song: 136 (listed at the bottom — mostly carousel threads whose
+- Unique songs: 394
+- With a direct Spotify track link: 388
+- With an Apple Music track link (iTunes match): 363
+- With a direct YouTube watch link: 217 (the rest use a labelled YouTube search link)
+- Languages: {'English': 349, 'Hindi': 17, 'Urdu': 8, 'Hindi/Urdu': 12, 'Spanish': 6, 'Punjabi': 1, 'Japanese': 1}
+- Types (from iTunes genre, see below): {'Pop': 117, 'Alternative / Indie': 65, 'Soundtrack': 11, 'Electronic / Dance': 38, 'Unknown': 32, 'Rock': 32, 'R&B / Soul': 18, 'Folk': 1, 'Hard Rock': 7, 'Indie Rock': 5, 'J-Pop': 5, 'Hip-Hop / Rap': 5, 'Singer/Songwriter': 8, 'Urbano latino': 3, 'Musicals': 1, 'K-Pop': 2, 'Metal': 2, 'Jazz': 3, 'Pop Latino': 4, 'Indie Pop': 7, 'Indian': 1, 'Country': 2, 'Roots Reggae': 1, 'Indian Pop': 6, 'Pop/Rock': 1, 'Latin': 3, 'Reggae': 1, 'Classical Crossover': 1, 'Bollywood': 4, 'Techno': 1, 'Contemporary R&B': 1, 'Adult Contemporary': 1, 'New Wave': 1, 'Christian': 1, 'Electronica': 2, "Children's Music": 1}
+- Posts with no verifiable song: 138 (listed at the bottom — mostly carousel threads whose
   songs live only in slide images; nothing was guessed for them)
 
 ## How songs were identified
@@ -74,7 +74,7 @@ to audit any record against its Instagram post.
 Create a playlist, then add every URI in `data/spotify_uris.txt` (the playlist created
 2026-10-29 is `spotify:playlist:1G3dlgJC0MyCt4EOHt88Va`).
 
-## Unverified posts (136)
+## Unverified posts (138)
 
 These posts named no title + artist pair in caption or reel-description text, so no song
 record was created for them. Most are carousel threads whose song lists live only in slide
@@ -216,3 +216,5 @@ images, or reels whose song lives only in the audio. Links are Instagram post UR
 - https://www.instagram.com/p/CxGIE6UpOVB/ — no song named in caption/narrative; songs only in carousel slides/audio
 - https://www.instagram.com/p/CLj0xbjgROQ/ — no song named in caption/narrative; songs only in carousel slides/audio
 - https://www.instagram.com/reel/DfH5DE-xA53/ — no song named in caption/narrative; only a Spotify playlist ('Binaural Beats: Focus') mentioned, no track title/artist
+- https://www.instagram.com/reel/DfxRFwGtgod/ — narrative-only 'petrichor' by Kali Uchis could not be verified: no Spotify or iTunes match, absent from both 'Sincerely,' and 'Sincerely: P.S.' tracklists and from a complete Kali Uchis discography list; likely a narrative hallucination of the reel's 'smell of summer rain' theme (petrichor = scent of rain). The reel's other 5 songs were verified and added.
+- https://www.instagram.com/reel/Df2NdLYSsgn/ — Top 5 anime songs reel: caption names no songs; narrative names only the anime series shown (Demon Slayer, Naruto Shippuden, Haikyuu!!, Jujutsu Kaisen, Death Note, Your Name) and commenter suggestions (Unravel, Sasageyo, Suzume, Otonoke) with no artist stated for any track — no verifiable title+artist pair.
