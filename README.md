@@ -16,12 +16,12 @@ and per-song links. The page reads the same `data/songs-*.json` shards as the ba
 
 ## Counts
 
-- Unique songs: 451
-- With a direct Spotify track link: 445
-- With an Apple Music track link (iTunes match): 414
-- With a direct YouTube watch link: 260 (the rest use a labelled YouTube search link)
-- Languages: {'English': 397, 'Hindi': 17, 'Urdu': 11, 'Hindi/Urdu': 12, 'Spanish': 6, 'Punjabi': 1, 'Japanese': 7}
-- Types (from iTunes genre, see below): {'Pop': 127, 'Alternative / Indie': 72, 'Soundtrack': 11, 'Electronic / Dance': 41, 'Unknown': 38, 'Rock': 36, 'R&B / Soul': 25, 'Singer/Songwriter': 10, 'Folk': 1, 'Hard Rock': 7, 'Indie Rock': 5, 'J-Pop': 7, 'Jazz': 6, 'Hip-Hop / Rap': 7, 'Holiday': 5, 'Urbano latino': 3, 'Musicals': 1, 'Soul': 3, 'K-Pop': 2, 'Metal': 2, 'Pop Latino': 4, 'Indie Pop': 7, 'Indian': 1, 'Country': 2, 'Roots Reggae': 1, 'Indian Pop': 6, 'Pop/Rock': 1, 'Latin': 3, 'Blues': 1, 'Alternative Folk': 1, 'Reggae': 1, 'Classical Crossover': 1, 'Bollywood': 4, 'Techno': 1, 'Contemporary R&B': 1, 'Adult Contemporary': 1, 'New Wave': 1, 'Contemporary Folk': 1, 'Christian': 1, 'Electronica': 2, "Children's Music": 1}
+- Unique songs: 457
+- With a direct Spotify track link: 451
+- With an Apple Music track link (iTunes match): 419
+- With a direct YouTube watch link: 262 (the rest use a labelled YouTube search link)
+- Languages: {'English': 403, 'Hindi': 17, 'Urdu': 11, 'Hindi/Urdu': 12, 'Spanish': 6, 'Punjabi': 1, 'Japanese': 7}
+- Types (from iTunes genre, see below): {'Pop': 127, 'Alternative / Indie': 73, 'Soundtrack': 11, 'Electronic / Dance': 42, 'Unknown': 39, 'Rock': 36, 'R&B / Soul': 26, 'Singer/Songwriter': 10, 'Folk': 1, 'Hard Rock': 7, 'Indie Rock': 5, 'J-Pop': 7, 'Jazz': 6, 'Hip-Hop / Rap': 7, 'Holiday': 5, 'Urbano latino': 3, 'Musicals': 1, 'Soul': 3, 'K-Pop': 2, 'Trance': 1, 'Metal': 2, 'Hardcore': 1, 'Pop Latino': 4, 'Indie Pop': 7, 'Indian': 1, 'Country': 2, 'Roots Reggae': 1, 'Indian Pop': 6, 'Pop/Rock': 1, 'Latin': 3, 'Blues': 1, 'Alternative Folk': 1, 'Reggae': 1, 'Classical Crossover': 1, 'Bollywood': 4, 'Techno': 1, 'Contemporary R&B': 1, 'Adult Contemporary': 1, 'New Wave': 1, 'Contemporary Folk': 1, 'Christian': 1, 'Electronica': 2, "Children's Music": 1}
 - Posts with no verifiable song: 141 (listed at the bottom — mostly carousel threads whose
   songs live only in slide images; nothing was guessed for them)
 
