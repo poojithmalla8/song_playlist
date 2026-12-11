@@ -16,13 +16,13 @@ and per-song links. The page reads the same `data/songs-*.json` shards as the ba
 
 ## Counts
 
-- Unique songs: 499
-- With a direct Spotify track link: 493
-- With an Apple Music track link (iTunes match): 460
-- With a direct YouTube watch link: 297 (the rest use a labelled YouTube search link)
-- Languages: {'English': 439, 'Hindi': 18, 'Urdu': 11, 'Hindi/Urdu': 17, 'Spanish': 6, 'Punjabi': 1, 'Japanese': 7}
-- Types (from iTunes genre, see below): {'Pop': 154, 'Alternative / Indie': 74, 'Soundtrack': 11, 'Electronic / Dance': 51, 'Unknown': 40, 'Rock': 36, 'R&B / Soul': 26, 'Singer/Songwriter': 10, 'Bollywood': 5, 'Indian Pop': 7, 'Folk': 1, 'Hard Rock': 7, 'Indie Rock': 5, 'J-Pop': 7, 'Jazz': 6, 'Hip-Hop / Rap': 7, 'Holiday': 5, 'Urbano latino': 3, 'Musicals': 1, 'Soul': 3, 'K-Pop': 2, 'Trance': 1, 'Metal': 2, 'Hardcore': 1, 'Pop Latino': 4, 'Indie Pop': 7, 'Indian': 1, 'Country': 2, 'Roots Reggae': 1, 'Regional Indian': 1, 'Pop/Rock': 1, 'Latin': 3, 'Blues': 2, 'Alternative Folk': 1, 'Reggae': 1, 'Classical Crossover': 1, 'Techno': 1, 'Contemporary R&B': 1, 'Adult Contemporary': 1, 'New Wave': 1, 'Contemporary Folk': 1, 'Christian': 1, 'Electronica': 2, "Children's Music": 1}
-- Posts with no verifiable song: 146 (listed at the bottom — mostly carousel threads whose
+- Unique songs: 533
+- With a direct Spotify track link: 527
+- With an Apple Music track link (iTunes match): 489
+- With a direct YouTube watch link: 319 (the rest use a labelled YouTube search link)
+- Languages: {'English': 453, 'Hindi': 18, 'Urdu': 11, 'Hindi/Urdu': 17, 'Tamil': 6, 'Telugu': 6, 'Spanish': 12, 'Punjabi': 1, 'Japanese': 7, 'French': 2}
+- Types (from iTunes genre, see below): {'Pop': 157, 'Alternative / Indie': 76, 'Soundtrack': 11, 'Electronic / Dance': 54, 'Unknown': 45, 'Rock': 37, 'R&B / Soul': 26, 'Singer/Songwriter': 10, 'Bollywood': 5, 'Indian Pop': 7, 'Folk': 1, 'Hard Rock': 7, 'Indie Rock': 5, 'Urbano latino': 4, 'Tamil': 6, 'J-Pop': 7, 'Jazz': 6, 'Hip-Hop / Rap': 9, 'Telugu': 6, 'Holiday': 5, 'Hip-Hop': 1, 'Musicals': 1, 'Soul': 3, 'K-Pop': 2, 'Trance': 1, 'Metal': 2, 'Hardcore': 1, 'Pop Latino': 4, 'Indie Pop': 7, 'Indian': 1, 'Country': 2, 'Roots Reggae': 1, 'Afro House': 1, 'Regional Indian': 1, 'Afrobeats': 1, 'Pop/Rock': 1, 'Latin': 3, 'Blues': 2, 'Alternative Folk': 1, 'Afro-Pop': 1, 'Reggae': 1, 'Christian': 2, 'Classical Crossover': 1, 'Techno': 1, 'Contemporary R&B': 1, 'Adult Contemporary': 1, 'New Wave': 1, 'Contemporary Folk': 1, 'Electronica': 2, "Children's Music": 1}
+- Posts with no verifiable song: 150 (listed at the bottom — mostly carousel threads whose
   songs live only in slide images; nothing was guessed for them)
 
 ## How songs were identified
@@ -74,7 +74,7 @@ to audit any record against its Instagram post.
 Create a playlist, then add every URI in `data/spotify_uris.txt` (the playlist created
 2026-10-29 is `spotify:playlist:1G3dlgJC0MyCt4EOHt88Va`).
 
-## Unverified posts (146)
+## Unverified posts (150)
 
 These posts named no title + artist pair in caption or reel-description text, so no song
 record was created for them. Most are carousel threads whose song lists live only in slide
@@ -226,3 +226,7 @@ images, or reels whose song lives only in the audio. Links are Instagram post UR
 - https://www.instagram.com/reel/Dgh9SaFgxXC/ — Concert clip: caption names Gracie Abrams but no song title is stated in caption/narrative
 - https://www.instagram.com/reel/Dec_czKJRwB/ — Gracie Abrams treadmill workout: narrative says a playlist is listed but does not enumerate its song titles
 - https://www.instagram.com/reel/DcFzIIHhNPk/ — South Indian songs playlist: narrative names 11 titles (Othaiyadi Pathayila, Ottala Muttaye, Unakkul Naane, Chinnamma Chilakkam, Vachindamma, Ora Kannala, Tum Tum, KALYANI, Manasilaayo, Pavazha Malli, Illuminati) but recording artists not stated in caption/narrative
+- https://www.instagram.com/reel/DgTA6y_t6m7/ — Gracie Abrams finish-the-lyrics quiz pitting albums Daughter from Hell vs The Secret of Us; narrative quotes lyric fragments but names no song title+artist pair
+- https://www.instagram.com/reel/DSKcIwfErIR/ — Motivational reel set to 'Ye Kadha' from Kerintha per narrative/comments; recording artist not stated in caption/narrative
+- https://www.instagram.com/reel/Dguzo1hPbCB/ — Banger South Indian playlist: narrative/on-screen text name 5 titles (Daru Daru, Paracha Malli, Rachimaa/Rachamaa, Kurchi Madathapetti, Peelings) with film names but no recording artists stated in caption/narrative
+- https://www.instagram.com/reel/DgwAJh9ytDv/ — South Indian songs part-2 (partial): 7 of 9 titles had on-screen Spotify artist overlays and were extracted; Kalyani and Aeroplane had no artist stated in caption/narrative/on-screen text, so those two were not extracted

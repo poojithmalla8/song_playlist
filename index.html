@@ -46,7 +46,7 @@ footer{max-width:1100px;margin:0 auto;padding:0 20px 30px;color:var(--muted);fon
 <script>
 let songs=[];
 async function load(){
-  for(let i=1;i<=5;i++){
+  for(let i=1;i<=6;i++){
     try{ const r=await fetch('data/songs-'+String(i).padStart(2,'0')+'.json'); if(r.ok) songs=songs.concat(await r.json()); }catch(e){}
   }
   const langs=[...new Set(songs.map(s=>s.language))].sort();
