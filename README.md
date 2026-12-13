@@ -16,12 +16,12 @@ and per-song links. The page reads the same `data/songs-*.json` shards as the ba
 
 ## Counts
 
-- Unique songs: 582
-- With a direct Spotify track link: 570
-- With an Apple Music track link (iTunes match): 528
-- With a direct YouTube watch link: 337 (the rest use a labelled YouTube search link)
-- Languages: {'English': 478, 'Telugu': 15, 'Urdu': 13, 'Hindi': 27, 'Hindi/Urdu': 18, 'Tamil': 6, 'Spanish': 12, 'Punjabi': 2, 'Malayalam': 1, 'Japanese': 7, 'French': 2, 'German': 1}
-- Types (from iTunes genre, see below): {'Pop': 174, 'Alternative / Indie': 79, 'Soundtrack': 11, 'Electronic / Dance': 54, 'Unknown': 55, 'Indian': 2, 'Rock': 37, 'R&B / Soul': 28, 'Singer/Songwriter': 11, 'Bollywood': 5, 'Indian Pop': 8, 'Folk': 1, 'Telugu': 11, 'Hard Rock': 7, 'Indie Rock': 5, 'Urbano latino': 4, 'Tamil': 6, 'J-Pop': 7, 'Jazz': 7, 'Hip-Hop / Rap': 11, 'Holiday': 5, 'Hip-Hop': 1, 'Musicals': 1, 'Soul': 3, 'K-Pop': 2, 'Trance': 1, 'Metal': 2, 'Indie Pop': 10, 'Hardcore': 1, 'Pop Latino': 4, 'Country': 2, 'Roots Reggae': 1, 'Afro House': 1, 'Regional Indian': 1, 'Afrobeats': 1, 'Pop/Rock': 1, 'Latin': 3, 'Blues': 2, 'Alternative Folk': 1, 'Afro-Pop': 1, 'Reggae': 2, 'Punjabi': 1, 'Christian': 2, 'Classical Crossover': 1, 'Techno': 1, 'Contemporary R&B': 1, 'Adult Contemporary': 1, 'New Wave': 1, 'Contemporary Folk': 1, 'Electronica': 2, "Children's Music": 1, 'House': 1}
+- Unique songs: 589
+- With a direct Spotify track link: 576
+- With an Apple Music track link (iTunes match): 534
+- With a direct YouTube watch link: 340 (the rest use a labelled YouTube search link)
+- Languages: {'English': 481, 'Telugu': 15, 'Urdu': 13, 'Hindi': 30, 'Hindi/Urdu': 19, 'Tamil': 6, 'Spanish': 12, 'Punjabi': 2, 'Malayalam': 1, 'Japanese': 7, 'French': 2, 'German': 1}
+- Types (from iTunes genre, see below): {'Pop': 177, 'Alternative / Indie': 79, 'Soundtrack': 11, 'Electronic / Dance': 55, 'Unknown': 56, 'Indian': 2, 'Rock': 37, 'R&B / Soul': 28, 'Singer/Songwriter': 11, 'Bollywood': 5, 'Indian Pop': 8, 'Folk': 1, 'Telugu': 11, 'Hard Rock': 7, 'Indie Rock': 5, 'Urbano latino': 4, 'Tamil': 6, 'J-Pop': 7, 'Jazz': 7, 'Hip-Hop / Rap': 11, 'Indie Pop': 11, 'Holiday': 5, 'Hip-Hop': 1, 'Musicals': 1, 'Soul': 3, 'K-Pop': 2, 'Trance': 1, 'Metal': 2, 'Hardcore': 1, 'House': 2, 'Pop Latino': 4, 'Country': 2, 'Roots Reggae': 1, 'Afro House': 1, 'Regional Indian': 1, 'Afrobeats': 1, 'Pop/Rock': 1, 'Latin': 3, 'Blues': 2, 'Alternative Folk': 1, 'Afro-Pop': 1, 'Reggae': 2, 'Punjabi': 1, 'Christian': 2, 'Classical Crossover': 1, 'Techno': 1, 'Contemporary R&B': 1, 'Adult Contemporary': 1, 'New Wave': 1, 'Contemporary Folk': 1, 'Electronica': 2, "Children's Music": 1}
 - Posts with no verifiable song: 151 (listed at the bottom — mostly carousel threads whose
   songs live only in slide images; nothing was guessed for them)
 
