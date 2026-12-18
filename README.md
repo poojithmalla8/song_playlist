@@ -16,13 +16,13 @@ and per-song links. The page reads the same `data/songs-*.json` shards as the ba
 
 ## Counts
 
-- Unique songs: 628
-- With a direct Spotify track link: 614
-- With an Apple Music track link (iTunes match): 569
-- With a direct YouTube watch link: 367 (the rest use a labelled YouTube search link)
-- Languages: {'English': 505, 'Punjabi': 4, 'Hindi': 38, 'Telugu': 15, 'Urdu': 15, 'Hindi/Urdu': 22, 'Tamil': 6, 'Spanish': 12, 'Malayalam': 1, 'Japanese': 7, 'French': 2, 'German': 1}
-- Types (from iTunes genre, see below): {'Pop': 194, 'Alternative / Indie': 84, 'Unknown': 57, 'Soundtrack': 11, 'Electronic / Dance': 58, 'Indian': 2, 'Rock': 37, 'R&B / Soul': 30, 'Singer/Songwriter': 11, 'Bollywood': 5, 'Indian Pop': 13, 'Folk': 1, 'Telugu': 11, 'Hard Rock': 7, 'Indie Rock': 5, 'Urbano latino': 4, 'Tamil': 6, 'J-Pop': 7, 'Jazz': 7, 'Hip-Hop / Rap': 15, 'Indie Pop': 12, 'Holiday': 5, 'Hip-Hop': 1, 'Musicals': 1, 'Soul': 3, 'K-Pop': 2, 'Trance': 1, 'Metal': 2, 'Hardcore': 1, 'House': 2, 'Pop Latino': 4, 'Country': 2, 'Roots Reggae': 1, 'Afro House': 1, 'Regional Indian': 1, 'Afrobeats': 1, 'Pop/Rock': 1, 'Latin': 3, 'Blues': 2, 'Alternative Folk': 1, 'Afro-Pop': 1, 'Reggae': 2, 'Downtempo': 1, 'Punjabi': 1, 'Christian': 2, 'Classical Crossover': 1, 'Techno': 1, 'Contemporary R&B': 1, 'Adult Contemporary': 1, 'New Wave': 1, 'Contemporary Folk': 1, 'Electronica': 2, "Children's Music": 1}
-- Posts with no verifiable song: 154 (listed at the bottom — mostly carousel threads whose
+- Unique songs: 651
+- With a direct Spotify track link: 637
+- With an Apple Music track link (iTunes match): 592
+- With a direct YouTube watch link: 388 (the rest use a labelled YouTube search link)
+- Languages: {'English': 518, 'Punjabi': 4, 'Hindi': 45, 'Telugu': 15, 'Urdu': 15, 'Hindi/Urdu': 22, 'Arabic': 3, 'Tamil': 6, 'Spanish': 12, 'Malayalam': 1, 'Japanese': 7, 'French': 2, 'German': 1}
+- Types (from iTunes genre, see below): {'Pop': 195, 'Alternative / Indie': 88, 'Unknown': 57, 'Soundtrack': 11, 'Electronic / Dance': 58, 'Indian': 2, 'Rock': 39, 'R&B / Soul': 34, 'Singer/Songwriter': 11, 'Bollywood': 12, 'Indian Pop': 13, 'Folk': 1, 'Telugu': 11, 'Hard Rock': 7, 'Indie Rock': 5, 'Urbano latino': 4, 'Tamil': 6, 'J-Pop': 7, 'Jazz': 7, 'Hip-Hop / Rap': 17, 'Indie Pop': 12, 'Holiday': 5, 'Hip-Hop': 1, 'Musicals': 1, 'Soul': 3, 'K-Pop': 2, 'Trance': 1, 'Metal': 2, 'Hardcore': 1, 'House': 2, 'Pop Latino': 4, 'Country': 3, 'Roots Reggae': 1, 'Afro House': 1, 'Regional Indian': 1, 'Afrobeats': 1, 'Pop/Rock': 1, 'Latin': 3, 'World': 1, 'Blues': 2, 'Alternative Folk': 1, 'Afro-Pop': 1, 'Arabic Pop': 1, 'Reggae': 2, 'Downtempo': 1, 'Punjabi': 1, 'Christian': 2, 'Classical Crossover': 1, 'Techno': 1, 'Contemporary R&B': 1, 'Adult Contemporary': 1, 'New Wave': 1, 'Contemporary Folk': 1, 'Electronica': 2, "Children's Music": 1}
+- Posts with no verifiable song: 155 (listed at the bottom — mostly carousel threads whose
   songs live only in slide images; nothing was guessed for them)
 
 ## How songs were identified
@@ -74,7 +74,7 @@ to audit any record against its Instagram post.
 Create a playlist, then add every URI in `data/spotify_uris.txt` (the playlist created
 2026-10-29 is `spotify:playlist:1G3dlgJC0MyCt4EOHt88Va`).
 
-## Unverified posts (154)
+## Unverified posts (155)
 
 These posts named no title + artist pair in caption or reel-description text, so no song
 record was created for them. Most are carousel threads whose song lists live only in slide
@@ -234,3 +234,4 @@ images, or reels whose song lives only in the audio. Links are Instagram post UR
 - https://www.instagram.com/reel/DgeiAEZhXCC/ — Concert clip: caption/narrative name Gracie Abrams (Look At My Life tour opening night, bridge) but no song title is stated in caption/narrative/on-screen text
 - https://www.instagram.com/reel/Dgo2SeftOTB/ — Concert clip: caption 'Just wow'; narrative describes a solo live performance but names no song title or artist in caption/narrative/on-screen text
 - https://www.instagram.com/reel/DhCifAjhsuk/ — Late-night-drive list: narrative also names 'Somebody Like You' with no artist stated, and 'Georgia Up Like Heaven' by 'Rockman/Mickey' — no Spotify/iTunes match for that pair after spelling-variant searches (2026-12-17), so neither was extracted; the other 8 named pairs were extracted
+- https://www.instagram.com/reel/Dfz7u6Nh5mN/ — 10 best late night drive songs list (partial): 9 titles had artists explicitly paired in the narrative and were extracted or merged as duplicates (Nights Like This, Pyramids already in DB); #6 'Mister Pistol Popper' had no artist explicitly paired with that title in caption/narrative/on-screen text, so it was not extracted
