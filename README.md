@@ -22,7 +22,7 @@ and per-song links. The page reads the same `data/songs-*.json` shards as the ba
 - With a direct YouTube watch link: 426 (the rest use a labelled YouTube search link)
 - Languages: {'English': 563, 'Punjabi': 4, 'Hindi': 45, 'Telugu': 15, 'Urdu': 15, 'Hindi/Urdu': 22, 'Arabic': 3, 'Tamil': 6, 'Spanish': 12, 'Malayalam': 1, 'Japanese': 7, 'French': 2, 'German': 1}
 - Types (from iTunes genre, see below): {'Pop': 211, 'Alternative / Indie': 95, 'Unknown': 59, 'Soundtrack': 11, 'Electronic / Dance': 61, 'Indian': 2, 'Rock': 39, 'R&B / Soul': 37, 'Singer/Songwriter': 11, 'Hip-Hop / Rap': 26, 'Bollywood': 12, 'Indian Pop': 13, 'Folk': 1, 'Telugu': 11, 'Hard Rock': 7, 'Indie Rock': 5, 'Urbano latino': 4, 'Tamil': 6, 'J-Pop': 7, 'Jazz': 7, 'Dubstep': 2, 'Indie Pop': 12, 'Holiday': 5, 'Hip-Hop': 1, 'Dance': 1, 'Musicals': 1, 'Soul': 3, 'K-Pop': 2, 'Trance': 1, 'Metal': 2, 'Hardcore': 1, 'House': 2, 'Pop Latino': 4, 'Country': 4, 'Roots Reggae': 1, 'Afro House': 1, 'Regional Indian': 1, 'Afrobeats': 1, 'Pop/Rock': 1, 'Latin': 3, 'World': 1, 'Blues': 2, 'Alternative Folk': 1, 'Electronica': 3, 'Afro-Pop': 1, 'Arabic Pop': 1, 'Reggae': 2, 'Downtempo': 1, 'Punjabi': 1, 'Christian': 2, 'Classical Crossover': 1, 'Techno': 1, 'Contemporary R&B': 1, 'Adult Contemporary': 1, 'New Wave': 1, 'Contemporary Folk': 1, "Children's Music": 1}
-- Posts with no verifiable song: 156 (listed at the bottom — mostly carousel threads whose
+- Posts with no verifiable song: 157 (listed at the bottom — mostly carousel threads whose
   songs live only in slide images; nothing was guessed for them)
 
 ## How songs were identified
@@ -74,7 +74,7 @@ to audit any record against its Instagram post.
 Create a playlist, then add every URI in `data/spotify_uris.txt` (the playlist created
 2026-10-29 is `spotify:playlist:1G3dlgJC0MyCt4EOHt88Va`).
 
-## Unverified posts (156)
+## Unverified posts (157)
 
 These posts named no title + artist pair in caption or reel-description text, so no song
 record was created for them. Most are carousel threads whose song lists live only in slide
@@ -236,3 +236,4 @@ images, or reels whose song lives only in the audio. Links are Instagram post UR
 - https://www.instagram.com/reel/DhCifAjhsuk/ — Late-night-drive list: narrative also names 'Somebody Like You' with no artist stated, and 'Georgia Up Like Heaven' by 'Rockman/Mickey' — no Spotify/iTunes match for that pair after spelling-variant searches (2026-12-17), so neither was extracted; the other 8 named pairs were extracted
 - https://www.instagram.com/reel/Dfz7u6Nh5mN/ — 10 best late night drive songs list (partial): 9 titles had artists explicitly paired in the narrative and were extracted or merged as duplicates (Nights Like This, Pyramids already in DB); #6 'Mister Pistol Popper' had no artist explicitly paired with that title in caption/narrative/on-screen text, so it was not extracted
 - https://www.instagram.com/reel/DhLY2kuxYe-/ — #1 Song From Every Year According to Billboard reel (partial): 8 title/artist pairs explicitly named in narrative/on-screen text/transcript for 2010-2017 were extracted or merged as duplicates (Thrift Shop and Happy new; Tik Tok, Rolling in the Deep, Somebody That I Used to Know, Uptown Funk, Love Yourself, Shape Of You already in DB); later years 2018-2022 are shown in the on-screen list but not named in the provided narrative/on-screen text/transcript segment, so no songs were guessed for those years (2026-12-21)
+- https://www.instagram.com/p/DgfBZpNDbxy/ — Gracie Abrams 'The Look At My Life Tour' setlist carousel (partial): narrative names 8 of 22 setlist titles (Death Wish, Hit The Wall, The Knife, Minibar, Crazy Girl, That's So True, Look At My Life, Daughter From Hell), all already in DB and merged as duplicates; remaining setlist titles and the 'Surprise Song (21)' are not named in caption/narrative, so no songs were guessed for them (2026-12-25)
